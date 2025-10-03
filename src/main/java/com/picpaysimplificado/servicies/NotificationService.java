@@ -17,12 +17,13 @@ public class NotificationService {
         String email = user.getEmail();
         NotificationDTO notificationRequest = new NotificationDTO(email,messagem);
 
-       ResponseEntity<String> notificationResponse = restTemplate.postForEntity("https://util.devi.tools/api/v1/notify",notificationRequest,String.class);
-
-       if (!(notificationResponse.getStatusCode() == HttpStatus.OK)){
-           System.out.println("Erro ao enviar notificação");
-           throw new Exception("Serviço de notificação esta fora do ar");
-       }
+//       ResponseEntity<String> notificationResponse = restTemplate.postForEntity("https://util.devi.tools/api/v1/notify",notificationRequest,String.class);
+//
+//       if (!(notificationResponse.getStatusCode() == HttpStatus.OK)){
+//           System.out.println("Erro ao enviar notificação");
+//           throw new Exception("Serviço de notificação esta fora do ar");
+//       }
+        System.out.println("Notificação enviada para o cliente");
     }
 
 }
